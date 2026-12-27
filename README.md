@@ -1,5 +1,7 @@
 # Tubestead
 
+[![The project in numbers](https://chrisdfennell.github.io/img/badges/repo/Tubestead.svg)](https://github.com/chrisdfennell/Tubestead)
+
 Self-hosted, YouTube-style video platform for your own hardware. Upload your
 videos through a clean web UI, have them processed for smooth in-browser
 playback, and browse / watch / re-download them — all from a single container
